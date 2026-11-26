@@ -1,0 +1,4 @@
+opencv-python>=4.8,<5
+numpy
+# Optional: Person AI segmentation (Install_Person_AI.bat)
+# mediapipe>=0.10.21,<0.11

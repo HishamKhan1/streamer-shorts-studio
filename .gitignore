@@ -1,0 +1,23 @@
+# Environments
+.shorts_venv/
+__pycache__/
+*.pyc
+
+# Local tools and models (downloaded by the install scripts)
+ffmpeg/
+bin/
+models/
+
+# Media and working folders
+01_Input_Clips/
+02_Finished_Shorts/
+03_Used_Originals/
+04_Detection_Reports/
+Drop Clips Here/
+*.mp4
+*.mov
+*.mkv
+
+# Secrets and backups
+.env
+*.bak
